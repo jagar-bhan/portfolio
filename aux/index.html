@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>aux · jagar bhan</title>
+    <meta name="description" content="aux is a music player that only plays music. no apps, no notifications, no downloads. dsgn 0010, fall 2026.">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#ffffff">
+    <meta property="og:title" content="aux · jagar bhan">
+    <meta property="og:description" content="a music player that only plays music. no apps, no notifications, no downloads.">
+    <meta property="og:type" content="article">
+    <meta property="og:image" content="https://jagar.bhan.com/og.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="aux · jagar bhan">
+    <meta name="twitter:description" content="a music player that only plays music. no apps, no notifications, no downloads.">
+    <meta name="twitter:image" content="https://jagar.bhan.com/og.jpg">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <link rel="stylesheet" href="/css/style.css">
+    <script>document.documentElement.classList.add("js");</script>
+  </head>
+  <body>
+    <a class="skip" href="#content">skip to content</a>
+    <header class="top-bar">
+      <button class="top-link menu-toggle" type="button" aria-expanded="false" aria-controls="menu">index</button>
+      <div class="top-title is-visible">jagar bhan</div>
+      <button class="top-link info-toggle" type="button" aria-expanded="false" aria-controls="info">info</button>
+    </header>
+    <nav class="popover menu" id="menu" aria-label="index">
+      <a href="/#top">top</a>
+      <a href="/wptp/">WPTP 22.6</a>
+      <a href="/aux/" aria-current="page">aux</a>
+      <a href="/#about">about</a>
+      <a href="/#contact">contact</a>
+    </nav>
+    <aside class="popover info" id="info" aria-label="info">
+      <button class="info-close" type="button">close</button>
+      <p><span data-contact="email" class="soon">email coming soon</span></p>
+      <p><span data-contact="resume" class="soon">resume coming soon</span></p>
+      <p><a href="https://jagar-bhan.github.io/" target="_blank" rel="noopener noreferrer">other work</a></p>
+    </aside>
+
+    <main class="page-main" id="content">
+      <div class="wrap">
+        <p class="label">project 02</p>
+        <h1>aux</h1>
+        <p class="lede">a music player that only plays music. no apps, no notifications, no downloads.</p>
+        <p class="meta-line">dsgn 0010, fall 2026, solo.</p>
+        <p class="meta-line">raspberry pi zero 2 wh, pirate audio screen, pisugar 3 battery, mopidy.</p>
+        <p class="meta-line">streams spotify over wifi. headphones only. no phone.</p>
+
+        <figure class="hero-figure narrow">
+          <div class="photo">
+            <picture>
+              <source type="image/webp" srcset="/images/aux-hero-480.webp 480w, /images/aux-hero-800.webp 800w, /images/aux-hero-1170.webp 1170w" sizes="(min-width: 760px) 680px, calc(100vw - 40px)">
+              <img src="/images/aux-hero.jpg" alt="aux with wired headphones on a white table." width="1170" height="1560" decoding="async" fetchpriority="high">
+            </picture>
+          </div>
+        </figure>
+
+        <section class="block">
+          <p class="label">the idea</p>
+          <h2>pass the aux, leave your phone in your pocket.</h2>
+          <div class="split">
+            <div>
+              <div class="prose">
+                <p>it streams straight from spotify over wifi, so you don't need your phone, a laptop, or a library of songs you had to buy and store. anyone with wifi can press play.</p>
+                <p>four buttons and a tiny screen. play, skip, volume, shuffle. that's it.</p>
+                <p>i left the boards showing on purpose. half ipod, half circuit board, all about getting your attention back.</p>
+              </div>
+              <p class="credit">from my artist statement, dsgn 0010</p>
+            </div>
+            <figure>
+              <div class="photo">
+                <picture>
+                  <source type="image/webp" srcset="/images/aux-cover-480.webp 480w, /images/aux-cover-800.webp 800w, /images/aux-cover-930.webp 930w" sizes="(min-width: 860px) 380px, calc(100vw - 40px)">
+                  <img src="/images/aux-cover.jpg" alt="close view of aux. the screen reads aux, and the jack is on top." width="930" height="1162" loading="lazy" decoding="async">
+                </picture>
+              </div>
+            </figure>
+          </div>
+        </section>
+
+        <section class="block">
+          <p class="label">build</p>
+          <h2>three boards, four buttons.</h2>
+          <div class="prose">
+            <p>pi zero 2 wh + pirate audio (1.3" screen, 4 buttons, headphone jack) + pisugar 3 (1200 mah). the battery sits beside the stack, so it's a long slim bar, kind of like a remote or an ipod. runs mopidy.</p>
+          </div>
+          <div class="shots">
+            <figure>
+              <div class="photo">
+                <picture>
+                  <source type="image/webp" srcset="/images/b-ruler-480.webp 480w, /images/b-ruler-800.webp 800w, /images/b-ruler-1200.webp 1200w, /images/b-ruler-1500.webp 1500w" sizes="(min-width: 800px) 520px, calc(100vw - 40px)">
+                  <img src="/images/b-ruler.jpg" alt="pirate audio board next to a pisugar battery, with a ruler above them." width="1500" height="1500" loading="lazy" decoding="async">
+                </picture>
+              </div>
+              <figcaption>pi zero 2 wh, pirate audio, and the pisugar 3 beside the stack. 1200 mah.</figcaption>
+            </figure>
+            <figure>
+              <div class="photo">
+                <picture>
+                  <source type="image/webp" srcset="/images/b-cal-480.webp 480w, /images/b-cal-800.webp 800w, /images/b-cal-1200.webp 1200w, /images/b-cal-1500.webp 1500w" sizes="(min-width: 800px) 520px, calc(100vw - 40px)">
+                  <img src="/images/b-cal.jpg" alt="the board stack on its side, held next to a caliper." width="1500" height="1500" loading="lazy" decoding="async">
+                </picture>
+              </div>
+              <figcaption>three boards.</figcaption>
+            </figure>
+            <figure>
+              <div class="photo">
+                <picture>
+                  <source type="image/webp" srcset="/images/side-480.webp 480w, /images/side-800.webp 800w, /images/side-1125.webp 1125w" sizes="(min-width: 800px) 520px, calc(100vw - 40px)">
+                  <img src="/images/side.jpg" alt="the pisugar battery beside aux, screen on." width="1125" height="1500" loading="lazy" decoding="async">
+                </picture>
+              </div>
+              <figcaption>the battery sits beside the stack. a long slim bar, kind of like a remote or an ipod.</figcaption>
+            </figure>
+            <figure>
+              <div class="photo">
+                <picture>
+                  <source type="image/webp" srcset="/images/aux-run-480.webp 480w, /images/aux-run-800.webp 800w, /images/aux-run-1126.webp 1126w" sizes="(min-width: 800px) 520px, calc(100vw - 40px)">
+                  <img src="/images/aux-run.jpg" alt="aux playing through wired headphones." width="1126" height="1501" loading="lazy" decoding="async">
+                </picture>
+              </div>
+              <figcaption>headphones only. no phone.</figcaption>
+            </figure>
+          </div>
+
+          <div class="map">
+            <div class="face" aria-hidden="true">
+              <span class="jack">jack</span>
+              <span class="btns"><span>B</span><span>A</span></span>
+              <span class="screen">aux</span>
+              <span class="btns"><span>Y</span><span>X</span></span>
+            </div>
+            <div>
+              <ol class="keys">
+                <li><b>B</b><span>tap next, hold previous</span></li>
+                <li><b>A</b><span>tap play / pause</span></li>
+                <li><b>Y</b><span>tap volume down, hold shuffle</span></li>
+                <li><b>X</b><span>tap volume up, hold playlists</span></li>
+              </ol>
+              <p class="map-note">button map, holding it with the jack on top.</p>
+              <p class="aside">to pick one song inside a playlist, browse the queue on the screen.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="block">
+          <p class="label">what broke</p>
+          <h2>it took a while to press play.</h2>
+          <div class="broke">
+            <h3>wifi</h3>
+            <p>my hotspot wasn't 2.4 ghz, so aux couldn't see it. switched it to 2.4, then registered aux on the campus network.</p>
+          </div>
+          <div class="broke">
+            <h3>"track not available"</h3>
+            <p>songs kept failing to play. i reflashed the sd card and set it up again.</p>
+          </div>
+          <div class="broke">
+            <h3>the case</h3>
+            <p>i modeled a 3d printed tray, lid, and button caps (127 × 35 × 26 mm). the print didn't work.</p>
+          </div>
+        </section>
+
+        <section class="block">
+          <h2>next</h2>
+          <ul class="plain">
+            <li>reprint the case and get the fit right.</li>
+            <li>riso print the poster. it never got printed.</li>
+          </ul>
+        </section>
+
+        <nav class="pager" aria-label="more">
+          <a href="/wptp/">WPTP 22.6</a>
+          <a href="/">index</a>
+        </nav>
+      </div>
+    </main>
+    <script src="/js/config.js" defer></script>
+    <script src="/js/site.js" defer></script>
+  </body>
+</html>
