@@ -145,7 +145,7 @@
 
   function playlistId(url) {
     var raw = String(url || "").trim();
-    if (!raw || raw.indexOf("[?]") !== -1) return "";
+    if (!raw || (raw.charAt(0) === "[" && raw.charAt(raw.length - 1) === "]")) return "";
     var match = raw.match(/playlist[/:]([A-Za-z0-9]+)/i);
     return match ? match[1] : "";
   }
