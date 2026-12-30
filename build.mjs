@@ -32,7 +32,7 @@ const required = [
   "css/style.css",
   "js/config.js",
   "js/site.js",
-  "images/wptp-hero-1560.webp",
+  "images/wptp-hero-1482.webp",
   "images/aux-hero-1170.webp",
   "assets/Jagar_Bhan_Resume.pdf",
   "og.jpg",
