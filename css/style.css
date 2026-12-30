@@ -173,6 +173,10 @@ a {
   pointer-events: auto;
 }
 
+body.player-open .popover {
+  top: 176px;
+}
+
 .menu {
   left: 22px;
 }
@@ -1158,7 +1162,7 @@ body {
   flex: 1 0 100%;
   display: flex;
   flex-wrap: wrap;
-  align-items: baseline;
+  align-items: center;
   gap: 8px 12px;
   max-width: 100%;
   padding: 6px 0 0;
@@ -1209,8 +1213,9 @@ body {
 }
 
 .player-embed {
-  flex: 1 0 100%;
-  width: min(300px, calc(100vw - 56px));
+  flex: 0 0 100%;
+  width: 100%;
+  max-width: 100%;
 }
 
 .player-embed[hidden] {
@@ -1219,7 +1224,7 @@ body {
 
 .player-embed iframe {
   display: block;
-  width: 100%;
+  width: min(300px, 100%);
   height: 80px;
   border: 0;
 }
@@ -1235,6 +1240,10 @@ body {
 
   .strip li {
     flex-basis: calc((100% - 54px) / 4);
+  }
+
+  body.aux-page .strip li {
+    flex-basis: min(280px, 72vw);
   }
 
   .aux-page .map {
@@ -1269,6 +1278,10 @@ body {
 
   .popover {
     top: 88px;
+  }
+
+  body.player-open .popover {
+    top: 176px;
   }
 }
 
