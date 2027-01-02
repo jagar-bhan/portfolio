@@ -25,13 +25,20 @@
     <a class="skip" href="#content">skip to content</a>
     <header class="top-bar">
       <button class="top-link menu-toggle" type="button" aria-expanded="false" aria-controls="menu">index</button>
-      <div class="top-title is-visible">jagar bhan</div>
+      <a class="top-title is-visible" href="/" aria-label="home">jagar bhan</a>
       <button class="top-link info-toggle" type="button" aria-expanded="false" aria-controls="info">info</button>
+      <div class="player" id="player" hidden>
+        <button class="player-btn" type="button" aria-pressed="false" aria-label="play">play</button>
+        <p class="player-track" aria-live="polite">walking to a 9am</p>
+        <a class="player-link" hidden href="https://open.spotify.com/" target="_blank" rel="noopener noreferrer">open on spotify</a>
+        <div class="player-embed" hidden></div>
+      </div>
     </header>
     <nav class="popover menu" id="menu" aria-label="index">
       <a href="/#top">top</a>
-      <a href="/wptp/" aria-current="page">WPTP 22.6</a>
       <a href="/aux/">aux</a>
+      <a href="/wptp/" aria-current="page">WPTP 22.6</a>
+      <a href="/#other">other work</a>
       <a href="/#about">about</a>
       <a href="/#contact">contact</a>
     </nav>
@@ -39,17 +46,34 @@
       <button class="info-close" type="button">close</button>
       <p><span data-contact="email" class="soon">email coming soon</span></p>
       <p><span data-contact="resume" class="soon">resume coming soon</span></p>
-      <p><a href="https://jagar-bhan.github.io/" target="_blank" rel="noopener noreferrer">other work</a></p>
+      <p><a href="/#other">other work</a></p>
     </aside>
 
-    <main class="page-main" id="content">
+    <main class="page-main" id="content" tabindex="-1">
       <div class="wrap">
-        <p class="label">project 01</p>
+        <p class="label">project 02</p>
         <h1>WPTP 22.6</h1>
         <p class="lede">a fake campus radio station. fm on paper.</p>
-        <p class="meta-line">dsgn 2260, pixel to print (riso). fall 2026, solo.</p>
-        <p class="meta-line">riso posters, laser-cut acrylic, nfc, arduino, a thrifted boombox.</p>
-        <p class="meta-line">shown at the communal ink "pixel to print" pop-up, dec 8, 2026, room 201C, charles addams fine arts hall.</p>
+
+        <dl class="facts">
+          <div>
+            <dt>timeline</dt>
+            <dd>fall 2026, dsgn 2260</dd>
+          </div>
+          <div>
+            <dt>role</dt>
+            <dd>design, electronics, code</dd>
+          </div>
+          <div>
+            <dt>team</dt>
+            <dd>solo</dd>
+          </div>
+          <div>
+            <dt>tools</dt>
+            <dd>riso, laser-cut acrylic, nfc, arduino, a thrifted boombox</dd>
+          </div>
+        </dl>
+        <p class="meta-line">pixel to print (riso). shown at the communal ink "pixel to print" pop-up, dec 8, 2026, room 201C, charles addams fine arts hall.</p>
 
         <figure class="hero-figure">
           <div class="photo">
@@ -94,44 +118,44 @@
         <section class="block">
           <p class="label">process</p>
           <h2>sketch, gut, wire, cut.</h2>
-          <div class="shots">
-            <figure>
-              <div class="photo">
+          <ol class="strip">
+            <li>
+              <div class="strip-photo">
                 <picture>
-                  <source type="image/webp" srcset="/images/p-sketch-480.webp 480w, /images/p-sketch-800.webp 800w, /images/p-sketch-1200.webp 1200w, /images/p-sketch-1308.webp 1308w" sizes="(min-width: 800px) 520px, calc(100vw - 40px)">
-                  <img src="/images/p-sketch.jpg" alt="notebook sketch of the boombox station." width="1308" height="1744" loading="lazy" decoding="async">
+                  <source type="image/webp" srcset="/images/p-sketch-480.webp 480w, /images/p-sketch-800.webp 800w, /images/p-sketch-1200.webp 1200w" sizes="(min-width: 900px) 220px, 70vw">
+                  <img src="/images/p-sketch.jpg" alt="notebook sketch of the boombox station." width="1200" height="1600" loading="lazy" decoding="async">
                 </picture>
               </div>
-              <figcaption>nov 23. first sketch of the boombox station.</figcaption>
-            </figure>
-            <figure>
-              <div class="photo">
+              <p class="strip-cap">nov 23. first sketch of the boombox station.</p>
+            </li>
+            <li>
+              <div class="strip-photo">
                 <picture>
-                  <source type="image/webp" srcset="/images/p-inside-480.webp 480w, /images/p-inside-800.webp 800w, /images/p-inside-1200.webp 1200w" sizes="(min-width: 800px) 520px, calc(100vw - 40px)">
+                  <source type="image/webp" srcset="/images/p-inside-480.webp 480w, /images/p-inside-800.webp 800w, /images/p-inside-1200.webp 1200w" sizes="(min-width: 900px) 220px, 70vw">
                   <img src="/images/p-inside.jpg" alt="the thrifted boombox opened up, speakers still in place." width="1200" height="1600" loading="lazy" decoding="async">
                 </picture>
               </div>
-              <figcaption>opening up the thrifted boombox. its own speakers stay.</figcaption>
-            </figure>
-            <figure>
-              <div class="photo">
+              <p class="strip-cap">opening up the thrifted boombox. its own speakers stay.</p>
+            </li>
+            <li>
+              <div class="strip-photo">
                 <picture>
-                  <source type="image/webp" srcset="/images/p-reader-480.webp 480w, /images/p-reader-800.webp 800w, /images/p-reader-1200.webp 1200w, /images/p-reader-1440.webp 1440w" sizes="(min-width: 800px) 520px, calc(100vw - 40px)">
+                  <source type="image/webp" srcset="/images/p-reader-480.webp 480w, /images/p-reader-800.webp 800w, /images/p-reader-1200.webp 1200w, /images/p-reader-1440.webp 1440w" sizes="(min-width: 900px) 220px, 70vw">
                   <img src="/images/p-reader.jpg" alt="an rc522 nfc reader." width="1440" height="1560" loading="lazy" decoding="async">
                 </picture>
               </div>
-              <figcaption>an rc522 nfc reader. it ends up under the gutted tape deck.</figcaption>
-            </figure>
-            <figure>
-              <div class="photo">
+              <p class="strip-cap">an rc522 nfc reader. it ends up under the tape deck.</p>
+            </li>
+            <li>
+              <div class="strip-photo">
                 <picture>
-                  <source type="image/webp" srcset="/images/p-cass-480.webp 480w, /images/p-cass-800.webp 800w, /images/p-cass-1140.webp 1140w" sizes="(min-width: 800px) 520px, calc(100vw - 40px)">
-                  <img src="/images/p-cass.jpg" alt="four clear acrylic cassettes, laser cut, one for each show." width="1140" height="1520" loading="lazy" decoding="async">
+                  <source type="image/webp" srcset="/images/p-cass-480.webp 480w, /images/p-cass-800.webp 800w, /images/p-cass-1200.webp 1200w" sizes="(min-width: 900px) 220px, 70vw">
+                  <img src="/images/p-cass.jpg" alt="four clear acrylic cassettes, laser cut, one for each show." width="1200" height="1600" loading="lazy" decoding="async">
                 </picture>
               </div>
-              <figcaption>cassettes: 3 layers of 1/8" clear acrylic, laser cut. the nfc sticker hides in the middle layer.</figcaption>
-            </figure>
-          </div>
+              <p class="strip-cap">cassettes: 3 layers of 1/8" clear acrylic, laser cut. the nfc sticker hides in the middle layer.</p>
+            </li>
+          </ol>
           <p class="aside">dropped along the way: a dfplayer (its sd card broke) and an lcd screen.</p>
         </section>
 
@@ -190,8 +214,8 @@
           <figure class="hero-figure">
             <div class="photo">
               <picture>
-                <source type="image/webp" srcset="/images/drop-480.webp 480w, /images/drop-800.webp 800w, /images/drop-1200.webp 1200w, /images/drop-1600.webp 1600w, /images/drop-1762.webp 1762w" sizes="(min-width: 1160px) 1080px, calc(100vw - 40px)">
-                <img src="/images/drop.jpg" alt="a hand putting a clear cassette into the boombox tape deck." width="1762" height="801" loading="lazy" decoding="async">
+                <source type="image/webp" srcset="/images/drop-480.webp 480w, /images/drop-800.webp 800w, /images/drop-1200.webp 1200w, /images/drop-1600.webp 1600w" sizes="(min-width: 1160px) 1080px, calc(100vw - 40px)">
+                <img src="/images/drop.jpg" alt="a hand putting a clear cassette into the boombox tape deck." width="1600" height="727" loading="lazy" decoding="async">
               </picture>
             </div>
             <figcaption>drop a cassette into the old tape deck.</figcaption>
@@ -208,7 +232,7 @@
           <figure class="clock-shot">
             <div class="photo">
               <picture>
-                <source type="image/webp" srcset="/images/clock-480.webp 480w, /images/clock-497.webp 497w" sizes="(min-width: 800px) 420px, calc(100vw - 40px)">
+                <source type="image/webp" srcset="/images/clock-480.webp 480w, /images/clock-497.webp 497w" sizes="(min-width: 800px) 420px, min(440px, calc(100vw - 40px))">
                 <img src="/images/clock.jpg" alt="four WPTP 22.6 posters hung two by two, forming one clock." width="497" height="663" loading="lazy" decoding="async">
               </picture>
             </div>
@@ -226,11 +250,12 @@
         </section>
 
         <nav class="pager" aria-label="more">
-          <a href="/aux/">next, aux</a>
+          <a href="/aux/">aux</a>
           <a href="/">index</a>
         </nav>
       </div>
     </main>
+
     <script src="/js/config.js" defer></script>
     <script src="/js/site.js" defer></script>
   </body>

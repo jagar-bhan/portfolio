@@ -69,6 +69,8 @@ const ship = [
   "assets",
   "wptp",
   "aux",
+  "class-site",
+  "sound-clouds",
   "CNAME",
   ".nojekyll",
 ];

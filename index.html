@@ -4,12 +4,12 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>jagar bhan</title>
-    <meta name="description" content="product design student at penn, into audio hardware. WPTP 22.6, a fake campus radio station, and aux, a music player that only plays music.">
+    <meta name="description" content="design junior at penn. i make things you can hold that play music. aux, a music player that only plays music, and WPTP 22.6, a fake campus radio station.">
     <meta name="author" content="Jagar Bhan">
     <meta name="robots" content="index, follow">
     <meta name="theme-color" content="#ffffff">
     <meta property="og:title" content="jagar bhan">
-    <meta property="og:description" content="product design student at penn, into audio hardware.">
+    <meta property="og:description" content="design junior at penn. i make things you can hold that play music.">
     <meta property="og:type" content="website">
     <meta property="og:image" content="https://jagar.bhan.com/og.jpg">
     <meta property="og:image:width" content="1200">
@@ -17,7 +17,7 @@
     <meta property="og:image:alt" content="jagar bhan. product design student at penn, into audio hardware.">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="jagar bhan">
-    <meta name="twitter:description" content="product design student at penn, into audio hardware.">
+    <meta name="twitter:description" content="design junior at penn. i make things you can hold that play music.">
     <meta name="twitter:image" content="https://jagar.bhan.com/og.jpg">
     <link rel="icon" href="/favicon.svg" type="image/svg+xml">
     <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
@@ -29,13 +29,20 @@
     <a class="skip" href="#content">skip to content</a>
     <header class="top-bar">
       <button class="top-link menu-toggle" type="button" aria-expanded="false" aria-controls="menu">index</button>
-      <div class="top-title">jagar bhan</div>
+      <a class="top-title" href="/" aria-label="home" tabindex="-1" aria-hidden="true">jagar bhan</a>
       <button class="top-link info-toggle" type="button" aria-expanded="false" aria-controls="info">info</button>
+      <div class="player" id="player" hidden>
+        <button class="player-btn" type="button" aria-pressed="false" aria-label="play">play</button>
+        <p class="player-track" aria-live="polite">walking to a 9am</p>
+        <a class="player-link" hidden href="https://open.spotify.com/" target="_blank" rel="noopener noreferrer">open on spotify</a>
+        <div class="player-embed" hidden></div>
+      </div>
     </header>
     <nav class="popover menu" id="menu" aria-label="index">
       <a href="/#top" aria-current="page">top</a>
-      <a href="/wptp/">WPTP 22.6</a>
       <a href="/aux/">aux</a>
+      <a href="/wptp/">WPTP 22.6</a>
+      <a href="/#other">other work</a>
       <a href="/#about">about</a>
       <a href="/#contact">contact</a>
     </nav>
@@ -43,51 +50,136 @@
       <button class="info-close" type="button">close</button>
       <p><span data-contact="email" class="soon">email coming soon</span></p>
       <p><span data-contact="resume" class="soon">resume coming soon</span></p>
-      <p><a href="https://jagar-bhan.github.io/" target="_blank" rel="noopener noreferrer">other work</a></p>
+      <p><a href="/#other">other work</a></p>
     </aside>
 
-    <main id="content">
+    <main id="content" tabindex="-1">
       <section class="hero" id="top">
         <div class="orb orb-a" aria-hidden="true"></div>
         <div class="orb orb-b" aria-hidden="true"></div>
         <div class="orb orb-c" aria-hidden="true"></div>
         <div class="hero-inner">
           <h1>jagar bhan</h1>
-          <p class="tagline">product design student at penn, into audio hardware.</p>
+          <p class="tagline">design junior at penn. i make things you can hold that play music.</p>
         </div>
       </section>
 
       <section class="section" id="work">
         <div class="wrap">
           <p class="label fade">work</p>
-          <a class="feature fade" href="/wptp/">
-            <div class="photo">
-              <picture>
-                <source type="image/webp" srcset="/images/wptp-hero-480.webp 480w, /images/wptp-hero-800.webp 800w, /images/wptp-hero-1200.webp 1200w, /images/wptp-hero-1482.webp 1482w" sizes="(min-width: 1160px) 1080px, calc(100vw - 40px)">
-                <img src="/images/wptp-hero.jpg" alt="WPTP 22.6 at the pop-up. four riso posters, a thrifted boombox, clear cassettes, and a laptop on the station page." width="1482" height="1359" decoding="async">
-              </picture>
-            </div>
-            <div class="feature-copy">
-              <p class="label">01</p>
-              <h2>WPTP 22.6</h2>
-              <p class="dek">a fake campus radio station</p>
-              <p class="view">view project <span class="arrow" aria-hidden="true">→</span></p>
-            </div>
-          </a>
           <a class="feature fade" href="/aux/">
             <div class="photo narrow framed">
               <picture>
                 <source type="image/webp" srcset="/images/aux-hero-480.webp 480w, /images/aux-hero-800.webp 800w, /images/aux-hero-1170.webp 1170w, /images/aux-hero-1600.webp 1600w" sizes="(min-width: 760px) 680px, calc(100vw - 40px)">
-                <img src="/images/aux-hero.jpg" alt="aux, a Pirate Audio music player with white wired earbuds, photographed from above on a light gray surface." width="1600" height="1600" loading="lazy" decoding="async">
+                <img src="/images/aux-hero.jpg" alt="aux, a Pirate Audio music player with white wired earbuds, photographed from above on a warm off-white surface." width="1600" height="1600" decoding="async">
               </picture>
             </div>
             <div class="feature-copy">
-              <p class="label">02</p>
+              <p class="label">01</p>
               <h2>aux</h2>
               <p class="dek">a music player that only plays music</p>
               <p class="view">view project <span class="arrow" aria-hidden="true">→</span></p>
             </div>
           </a>
+          <a class="feature fade" href="/wptp/">
+            <div class="photo">
+              <picture>
+                <source type="image/webp" srcset="/images/wptp-hero-480.webp 480w, /images/wptp-hero-800.webp 800w, /images/wptp-hero-1200.webp 1200w, /images/wptp-hero-1482.webp 1482w" sizes="(min-width: 1160px) 1080px, calc(100vw - 40px)">
+                <img src="/images/wptp-hero.jpg" alt="WPTP 22.6 at the pop-up. four riso posters, a thrifted boombox, clear cassettes, and a laptop on the station page." width="1482" height="1359" loading="lazy" decoding="async">
+              </picture>
+            </div>
+            <div class="feature-copy">
+              <p class="label">02</p>
+              <h2>WPTP 22.6</h2>
+              <p class="dek">a fake campus radio station</p>
+              <p class="view">view project <span class="arrow" aria-hidden="true">→</span></p>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <section class="section other-work" id="other">
+        <div class="wrap">
+          <p class="label fade">other work</p>
+          <ul class="other-list fade">
+            <li>
+              <a href="/wptp/">
+                <span class="other-thumb">
+                  <picture>
+                    <source type="image/webp" srcset="/images/clock-480.webp 480w, /images/clock-497.webp 497w" sizes="88px">
+                    <img src="/images/clock.jpg" alt="four WPTP 22.6 riso posters hung two by two, forming one clock." width="497" height="663" loading="lazy" decoding="async">
+                  </picture>
+                </span>
+                <span class="other-copy">
+                  <span class="other-name">riso posters</span>
+                  <span class="other-meta">WPTP 22.6, dsgn 2260</span>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a href="/sound-clouds/">
+                <span class="other-thumb">
+                  <picture>
+                    <source type="image/webp" srcset="/images/sound-clouds-480.webp" sizes="88px">
+                    <img src="/images/sound-clouds.jpg" alt="the sound clouds page, with clouds, a lyrics panel, and the line happiness hit her like a train on a track." width="900" height="900" loading="lazy" decoding="async">
+                  </picture>
+                </span>
+                <span class="other-copy">
+                  <span class="other-name">sound clouds</span>
+                  <span class="other-meta">class site, s2a2</span>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a href="/class-site/">
+                <span class="other-thumb">
+                  <picture>
+                    <source type="image/webp" srcset="/images/class-site-480.webp" sizes="88px">
+                    <img src="/images/class-site.jpg" alt="the old class site home page, with the word portfolio." width="900" height="900" loading="lazy" decoding="async">
+                  </picture>
+                </span>
+                <span class="other-copy">
+                  <span class="other-name">old class site</span>
+                  <span class="other-meta">art of the web</span>
+                </span>
+              </a>
+            </li>
+            <li>
+              <div class="other-slot other-beam">
+                <span class="other-thumb">
+                  <picture>
+                    <source type="image/webp" srcset="/images/beam-cover-480.webp 480w, /images/beam-cover-800.webp 800w, /images/beam-cover-1200.webp 1200w, /images/beam-cover-1600.webp 1600w" sizes="88px">
+                    <img src="/images/beam-cover.jpg" alt="a curvy cardboard floor-plan model on graph paper, from the beam center architecture curriculum." width="1600" height="1600" loading="lazy" decoding="async">
+                  </picture>
+                </span>
+                <span class="other-copy">
+                  <span class="other-name">beam center</span>
+                  <span class="other-meta">design education intern, brooklyn, summer 2025</span>
+                  <span class="other-note">designed and taught a 4-stage architecture curriculum for about 90 high school students across 3 classes, from concept sketches to scaled physical models. prototyped the whole curriculum first in cardboard, particle board, and exacto knives.</span>
+                </span>
+                <div class="beam-strip">
+                  <figure>
+                    <picture>
+                      <source type="image/webp" srcset="/images/beam-angular-480.webp 480w, /images/beam-angular-800.webp 800w, /images/beam-angular-1200.webp 1200w, /images/beam-angular-1302.webp 1302w" sizes="(max-width: 640px) 30vw, 180px">
+                      <img src="/images/beam-angular.jpg" alt="an angular cardboard architecture model on graph paper, from the beam center architecture curriculum." width="1302" height="1600" loading="lazy" decoding="async">
+                    </picture>
+                  </figure>
+                  <figure>
+                    <picture>
+                      <source type="image/webp" srcset="/images/beam-sketch-480.webp 480w, /images/beam-sketch-800.webp 800w, /images/beam-sketch-1200.webp 1200w, /images/beam-sketch-1600.webp 1600w" sizes="(max-width: 640px) 30vw, 180px">
+                      <img src="/images/beam-sketch.jpg" alt="a floor-plan sketch on graph paper with a ruler, from the beam center architecture curriculum." width="1600" height="1037" loading="lazy" decoding="async">
+                    </picture>
+                  </figure>
+                  <figure>
+                    <picture>
+                      <source type="image/webp" srcset="/images/beam-box-480.webp 480w, /images/beam-box-800.webp 800w, /images/beam-box-1200.webp 1200w, /images/beam-box-1600.webp 1600w" sizes="(max-width: 640px) 30vw, 180px">
+                      <img src="/images/beam-box.jpg" alt="an open cardboard box structure on a work table, from the beam center architecture curriculum." width="1600" height="840" loading="lazy" decoding="async">
+                    </picture>
+                  </figure>
+                </div>
+              </div>
+            </li>
+          </ul>
         </div>
       </section>
 
@@ -112,11 +204,11 @@
               <span data-contact="resume" class="soon">resume coming soon</span>
             </p>
             <p class="thanks">thanks for looking.</p>
-            <p class="other"><a href="https://jagar-bhan.github.io/" target="_blank" rel="noopener noreferrer">other work</a></p>
           </div>
         </div>
       </section>
     </main>
+
     <script src="/js/config.js" defer></script>
     <script src="/js/site.js" defer></script>
   </body>
