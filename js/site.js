@@ -83,18 +83,28 @@
 
   var hero = document.querySelector(".hero");
   var title = document.querySelector(".top-title");
+  function setTitleVisible(visible) {
+    title.classList.toggle("is-visible", visible);
+    if (visible) {
+      title.removeAttribute("tabindex");
+      title.removeAttribute("aria-hidden");
+    } else {
+      title.setAttribute("tabindex", "-1");
+      title.setAttribute("aria-hidden", "true");
+    }
+  }
   if (hero && title) {
     var heroWatcher = new IntersectionObserver(
       function (entries) {
         entries.forEach(function (entry) {
-          title.classList.toggle("is-visible", !entry.isIntersecting);
+          setTitleVisible(!entry.isIntersecting);
         });
       },
       { threshold: 0.35 }
     );
     heroWatcher.observe(hero);
   } else if (title) {
-    title.classList.add("is-visible");
+    setTitleVisible(true);
   }
 
   var site = window.SITE || {};
